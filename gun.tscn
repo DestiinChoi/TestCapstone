@@ -1,0 +1,20 @@
+[gd_scene format=3 uid="uid://du5i8r7jdycua"]
+
+[ext_resource type="Texture2D" uid="uid://bkijrwg8ye2og" path="res://pistol/pistol.png" id="1_vk1bi"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_dk5gl"]
+radius = 384.55298
+
+[node name="Gun" type="Area2D" unique_id=1238384769]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1661484095]
+shape = SubResource("CircleShape2D_dk5gl")
+
+[node name="WeaponPivot" type="Marker2D" parent="." unique_id=2126804277]
+
+[node name="Pistol" type="Sprite2D" parent="WeaponPivot" unique_id=1663525692]
+position = Vector2(120, -10)
+texture = ExtResource("1_vk1bi")
+
+[node name="ShootingPoint" type="Marker2D" parent="WeaponPivot/Pistol" unique_id=356290352]
+position = Vector2(25, -10)
