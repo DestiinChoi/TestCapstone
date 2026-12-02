@@ -2,6 +2,7 @@
 
 [ext_resource type="PackedScene" uid="uid://pbmyh1qru7p" path="res://characters/happy_boo/happy_boo.tscn" id="1_4flbx"]
 [ext_resource type="Script" uid="uid://yh2ao5or56lq" path="res://player.gd" id="1_onrkg"]
+[ext_resource type="PackedScene" uid="uid://du5i8r7jdycua" path="res://gun.tscn" id="3_i3pqv"]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_fsg41"]
 radius = 34.525352
@@ -14,3 +15,8 @@ unique_name_in_owner = true
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1797248358]
 shape = SubResource("CircleShape2D_fsg41")
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=1907189164]
+
+[node name="Gun" parent="." unique_id=1238384769 instance=ExtResource("3_i3pqv")]
+position = Vector2(-1, -47)
