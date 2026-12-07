@@ -12,6 +12,7 @@ collision_mask = 3
 script = ExtResource("1_nokgg")
 
 [node name="Slime" parent="." unique_id=2008890567 instance=ExtResource("2_ubaqv")]
+unique_name_in_owner = true
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1805261111]
 position = Vector2(0, -27)

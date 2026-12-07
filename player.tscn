@@ -7,6 +7,23 @@
 [sub_resource type="CircleShape2D" id="CircleShape2D_fsg41"]
 radius = 34.525352
 
+[sub_resource type="CircleShape2D" id="CircleShape2D_i3pqv"]
+radius = 42.190044
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_i3pqv"]
+bg_color = Color(0.0991069, 0.10045246, 0.09910736, 1)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_hqtel"]
+bg_color = Color(0.45844865, 0.66905886, 0.34727004, 1)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+
 [node name="Player" type="CharacterBody2D" unique_id=2019407457]
 script = ExtResource("1_onrkg")
 
@@ -20,3 +37,20 @@ shape = SubResource("CircleShape2D_fsg41")
 
 [node name="Gun" parent="." unique_id=1238384769 instance=ExtResource("3_i3pqv")]
 position = Vector2(-1, -47)
+
+[node name="HurtBox" type="Area2D" parent="." unique_id=1221274278]
+unique_name_in_owner = true
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="HurtBox" unique_id=142970602]
+shape = SubResource("CircleShape2D_i3pqv")
+debug_color = Color(0.98051506, 0.0945491, 0.26674226, 0.41960785)
+
+[node name="ProgressBar" type="ProgressBar" parent="." unique_id=1833278626]
+offset_left = -133.0
+offset_top = -150.0
+offset_right = 130.0
+offset_bottom = -123.0
+theme_override_styles/background = SubResource("StyleBoxFlat_i3pqv")
+theme_override_styles/fill = SubResource("StyleBoxFlat_hqtel")
+value = 40.0
+show_percentage = false
