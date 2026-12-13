@@ -2,7 +2,7 @@
 
 [ext_resource type="PackedScene" uid="uid://c1sx7bic4uhdj" path="res://player.tscn" id="1_3cish"]
 [ext_resource type="Script" uid="uid://dlioxh6uq04sj" path="res://survivors_game.gd" id="1_l26od"]
-[ext_resource type="PackedScene" uid="uid://dq3r015sr1uql" path="res://pine_tree.tscn" id="2_y3pti"]
+[ext_resource type="Script" uid="uid://dtjhkgv3d4ghr" path="res://camera_shake.gd" id="3_qqaft"]
 
 [sub_resource type="Curve2D" id="Curve2D_qqaft"]
 _data = {
@@ -20,39 +20,26 @@ layer = -30
 [node name="ColorRect" type="ColorRect" parent="CanvasLayer" unique_id=1330519910]
 offset_right = 1920.0
 offset_bottom = 1080.0
+scale = Vector2(0.33334577, 0.33334008)
+color = Color(0.32941177, 0.30588236, 0.40784314, 1)
 metadata/_edit_use_anchors_ = true
 
 [node name="Player" parent="." unique_id=2019407457 instance=ExtResource("1_3cish")]
-position = Vector2(844, 516)
+position = Vector2(328, 187)
 
 [node name="Path2D" type="Path2D" parent="Player" unique_id=167071343]
-position = Vector2(-844, -516)
+position = Vector2(-408, -202.99997)
+scale = Vector2(0.41051066, 0.36317822)
 curve = SubResource("Curve2D_qqaft")
 
 [node name="PathFollow2D" type="PathFollow2D" parent="Player/Path2D" unique_id=1574192244]
 unique_name_in_owner = true
 position = Vector2(-69, -111)
 
-[node name="PineTree" parent="." unique_id=524914792 instance=ExtResource("2_y3pti")]
-position = Vector2(88, 206)
-
-[node name="PineTree2" parent="." unique_id=1281122304 instance=ExtResource("2_y3pti")]
-position = Vector2(1461, 509)
-
-[node name="PineTree3" parent="." unique_id=1593437072 instance=ExtResource("2_y3pti")]
-position = Vector2(113, 642)
-
-[node name="PineTree4" parent="." unique_id=886846989 instance=ExtResource("2_y3pti")]
-position = Vector2(626, 258)
-
-[node name="PineTree5" parent="." unique_id=236957995 instance=ExtResource("2_y3pti")]
-position = Vector2(766, 904)
-
-[node name="PineTree6" parent="." unique_id=965100007 instance=ExtResource("2_y3pti")]
-position = Vector2(1237, 152)
-
-[node name="PineTree7" parent="." unique_id=932018636 instance=ExtResource("2_y3pti")]
-position = Vector2(1256, 874)
+[node name="MainCamera" type="Camera2D" parent="Player" unique_id=1886816066]
+position_smoothing_enabled = true
+position_smoothing_speed = 12.0
+script = ExtResource("3_qqaft")
 
 [node name="Timer" type="Timer" parent="." unique_id=352243903]
 wait_time = 0.25
@@ -77,12 +64,13 @@ anchor_left = 0.5
 anchor_top = 0.5
 anchor_right = 0.5
 anchor_bottom = 0.5
-offset_left = -43.5
-offset_top = -24.5
-offset_right = 43.5
-offset_bottom = 24.5
+offset_left = -247.0
+offset_top = -71.0
+offset_right = 729.0
+offset_bottom = 424.0
 grow_horizontal = 2
 grow_vertical = 2
+scale = Vector2(0.49714607, 0.54566425)
 theme_override_font_sizes/font_size = 180
 text = "Game Over
 "
